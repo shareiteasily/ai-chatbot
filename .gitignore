@@ -8,6 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+uv.lock
 
 # Environment variables
 .env
+*.toml
+.venv
+
+git_remote_info.md
