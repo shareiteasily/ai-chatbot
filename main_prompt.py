@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 from llama_index.core import PromptTemplate
-import ai_model_caller_using_langchain
+import api_caller.ai_model_caller_using_langchain as api_call
 
 load_dotenv()
 
@@ -42,7 +42,7 @@ def main():
   
     final_prompt = get_prompt(sample_user_query)
 
-    response = ai_model_caller_using_langchain.call_Groq_llm_using_langchain_lib(final_prompt)
+    response = api_call.call_Groq_llm_using_langchain_lib(final_prompt)
 
     print_output(response.content)
 

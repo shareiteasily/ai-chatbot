@@ -1,6 +1,6 @@
-import ai_model_caller
-import ai_model_caller_using_langchain
-import ai_model_caller_using_llamaindex
+import api_caller.ai_model_caller_direct_lib
+import api_caller.ai_model_caller_using_langchain as lang_api_call
+import api_caller.ai_model_caller_using_llamaindex as llamai_api_call
 
 
 def main():
@@ -17,7 +17,7 @@ def main():
 
     # response = ai_model_caller_using_langchain.call_gemini_chat_llm_using_langchain(messages)
 
-    response = ai_model_caller_using_llamaindex.call_gemini_using_llama_index_lib(user_prompt)
+    response = llamai_api_call.call_gemini_using_llama_index_lib(user_prompt)
 
     # response = ai_model_caller_using_llamaindex.call_gemini_chat_using_llama_index_lib(
     #     ai_model_caller_using_llamaindex.get_chat_messages(user_prompt, system_prompt)

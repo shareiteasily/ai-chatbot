@@ -8,10 +8,10 @@ from llama_index.llms.ollama import Ollama
 
 load_dotenv()
 
-print(f"OLLAMA_API_KEY: {os.getenv('OLLAMA_API_KEY')}")
-print(f"GEMINI_API_KEY: {os.getenv('GEMINI_API_KEY')}")
-print(f"PINECONE_API_KEY: {os.getenv('PINECONE_API_KEY')}")
-print(f"PINECONE_INDEX: {os.getenv('PINECONE_INDEX')}")
+# print(f"OLLAMA_API_KEY: {os.getenv('OLLAMA_API_KEY')}")
+# print(f"GEMINI_API_KEY: {os.getenv('GEMINI_API_KEY')}")
+# print(f"PINECONE_API_KEY: {os.getenv('PINECONE_API_KEY')}")
+# print(f"PINECONE_INDEX: {os.getenv('PINECONE_INDEX')}")
 
 def call_ollama_llm_using_llama_index_lib(messages): # message here is plain text
     print("Calling Ollama LLM using llama index lib")  

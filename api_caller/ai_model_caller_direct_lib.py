@@ -6,10 +6,10 @@ from groq import Groq
 
 load_dotenv()
 
-print(f"OLLAMA_API_KEY: {os.getenv('OLLAMA_API_KEY')}")
-print(f"GEMINI_API_KEY: {os.getenv('GEMINI_API_KEY')}")
-print(f"PINECONE_API_KEY: {os.getenv('PINECONE_API_KEY')}")
-print(f"PINECONE_INDEX: {os.getenv('PINECONE_INDEX')}")
+# print(f"OLLAMA_API_KEY: {os.getenv('OLLAMA_API_KEY')}")
+# print(f"GEMINI_API_KEY: {os.getenv('GEMINI_API_KEY')}")
+# print(f"PINECONE_API_KEY: {os.getenv('PINECONE_API_KEY')}")
+# print(f"PINECONE_INDEX: {os.getenv('PINECONE_INDEX')}")
 
 def call_llm_using_ollama(messages):
     print("Calling LLM using Ollama")  
