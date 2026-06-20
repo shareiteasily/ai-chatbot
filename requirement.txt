@@ -1,4 +1,6 @@
+uv
 streamlit
 python-dotenv
 lanchain-community
 langchain-groq
+llama-index
